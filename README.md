@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.vercel.app/?lines=Hi,+I'm+Vũ+Thị+Hoài+Thu+👋;Front-end+Developer+💻;React+•+Next.js+•+TypeScript&font=Fira+Code&size=28&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=435" alt="Typing SVG" />
 
   <p align="center">
-    Build scalable <b>Trading & E-commerce</b> applications with passion.<br>
+    Front-end Developer building <b>construction management, trading & e-commerce</b> web apps.<br>
     Creating beautiful UI/UX and high-performance web experiences.
   </p>
 
@@ -35,21 +35,21 @@ const hoaithu = {
   name: "Vũ Thị Hoài Thu",
   role: "Front-end Developer",
   location: "Hanoi, Vietnam",
-  experience: "2+ Years",
+  experience: "3.5+ Years",
   expertise: [
-    "High-frequency Trading Platforms",
-    "E-commerce Applications",
-    "Real-time Data Visualization",
-    "Admin Dashboards"
+    "Construction Management Web Apps",
+    "3D BIM Viewer",
+    "Real-time Trading Platforms",
+    "E-commerce & Admin Dashboards"
   ],
-  currentFocus: "Three.js & Advanced React Patterns",
+  currentFocus: "Full-stack Development & Security",
   funFact: "Love coding in cozy RGB-lit workspace 💜"
 };
 ```
 
-- 🔭 I'm currently working on **High-frequency Trading Platforms & Admin Portals**
-- 🌱 I'm currently deep diving into **Three.js** & **Advanced React Patterns**
-- 💼 Experience: **2+ Years** in Fintech (VPS Securities) & E-commerce
+- 🔭 I'm currently working on a **construction management web app with a 3D BIM viewer** at **VCI Digital**
+- 🌱 I'm currently learning **full-stack development** & **security**
+- 💼 Experience: **3.5+ Years** across Construction Tech, Fintech (VPS Securities) & E-commerce
 - ⚡ Fun fact: I love a **Cozy RGB setup** with pixel art vibes 🌙
 
 ---
@@ -74,7 +74,7 @@ const hoaithu = {
 | **Category** | **Technologies** |
 | :--- | :--- |
 | **Languages** | JavaScript, TypeScript |
-| **Frontend** | ReactJS, NextJS, Redux (Toolkit/Saga), TailwindCSS, React Router, Custom Hooks |
+| **Frontend** | React 19, Next.js, Zustand, TanStack, Redux (Toolkit/Saga), TailwindCSS, Feature-Sliced Design (FSD), React Router, Custom Hooks |
 | **UI Libraries** | Material UI (MUI), Ant Design, Radix UI, ShadCN UI, React Hook Form |
 | **Backend** | Node.js (NestJS, ExpressJS), PostgreSQL, Prisma ORM |
 | **Tools** | Git, GitHub, VS Code, Figma, Postman, Webpack, Vite |
@@ -84,6 +84,15 @@ const hoaithu = {
 ---
 
 ### 💼 Professional Experience
+
+#### 🏢 **VCI Digital** - Front-end Developer
+**Present** | Construction Management Web App
+
+> Developing the front end of a construction management web application with a 3D BIM viewer.
+
+**Tech Stack:** `React 19` `TypeScript` `Zustand` `TanStack` `TailwindCSS` `FSD`
+
+---
 
 #### 🏢 **Goline Corporation** - Front-end Developer
 **01/2025 - 10/2025** | Web Trading Platform for VPS Securities
@@ -142,6 +151,16 @@ const hoaithu = {
 - ✅ Implemented Light/Dark mode and multi-language support
 
 **Tech Stack:** `ReactJS` `Tailwind CSS` `Redux Toolkit` `NestJS` `Prisma ORM`
+
+---
+
+### 🚀 Personal Project
+
+#### 🧾 **Bill-Snap**
+
+> Snap a receipt, let AI split out the items, share the bill and pay with VietQR.
+
+**🔗 Live:** [bill-snap.mamcodevungnui.com](https://bill-snap.mamcodevungnui.com)
 
 ---
 
@@ -221,11 +240,8 @@ const hoaithu = {
 
 ### 🌱 Currently Learning
 
-- 🎨 **Three.js** - 3D graphics and interactive experiences
-- ⚛️ **Advanced React Patterns** - Performance optimization & best practices
-- 🚀 **Next.js 14+** - App Router & Server Components
-- 📘 **TypeScript** - Advanced types and generics
-- 🎯 **UI/UX Design** - Design principles and accessibility
+- 🧩 **Full-stack Development** - Building and self-hosting my own products
+- 🔐 **Security** - Web application security
 
 ---
 
@@ -242,7 +258,7 @@ const hoaithu = {
 ### 📚 Education
 
 **Academy of Cryptography Techniques (KMA)**  
-*Major: Information Technology*
+*Major: Information Technology · Final-year student*
 
 ---
 
@@ -276,6 +292,6 @@ const hoaithu = {
   
   Made with ❤️ and lots of ☕
   
-  *Building scalable Trading & E-commerce applications with passion*
+  *Building useful web products with passion*
   
 </div>
